@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judo classes in Almaty for children and adults</title>
+<meta name="description" content="Judo training for ages 7 to 40. See the schedule and book a free trial class.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230b4f9c'/><path d='M4 14h24v5H4z' fill='white'/></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Judo classes in Almaty">
+<meta property="og:description" content="See the schedule and book a free trial class.">
+<meta property="og:url" content="https://danial-nr.github.io/lab09-judo/">
+<meta property="og:image" content="https://danial-nr.github.io/lab09-judo/hero.webp">
+<style>
+:root{--bg:#fff;--text:#1a1a1a;--soft:#eef2f7;--link:#0b4f9c;--btn:#0b4f9c}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--text:#eee;--soft:#1e232a;--link:#8ab8ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,sans-serif}
+header,section,footer{padding:2rem max(1rem,(100% - 46rem)/2)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+a{color:var(--link);padding:.5rem 0}
+h1{font-size:2.25rem;line-height:1.15}
+img{max-width:100%;height:auto}
+.button,button{display:inline-block;background:var(--btn);color:#fff;border:0;padding:.8rem 1.25rem;font:inherit;cursor:pointer}
+.alt{background:var(--soft)}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.5rem;border-bottom:1px solid #888}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+form{display:grid;gap:1rem;max-width:28rem}
+input,select{display:block;width:100%;padding:.7rem;font:inherit}
+.trap{display:none}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main"><a href="#schedule">Schedule</a><a href="#coaches">Coaches</a><a href="#trial">Free trial</a></nav>
+</header>
+<main>
+  <section>
+    <h1>Judo classes in Almaty for ages 7 to 40</h1>
+    <p>Safe, regular training in groups matched to your age and level.</p>
+    <a class="button" href="#trial">Book a free trial class</a>
+    <p><img src="hero.webp" width="800" height="500" alt="Children practising a judo throw on a mat"></p>
+  </section>
+  <section class="alt">
+    <h2>Why train with us</h2>
+    <div class="grid">
+      <div><h3>Groups by age</h3><p>Children train with children of a similar age and experience.</p></div>
+      <div><h3>Safety first</h3><p>Every beginner learns how to fall before learning how to throw.</p></div>
+    </div>
+  </section>
+  <section id="schedule">
+    <h2>Training schedule</h2>
+    <div class="table"><table>
+      <tr><th>Group</th><th>Days</th><th>Time</th><th>Coach</th></tr>
+      <tr><td>Ages 7–10</td><td>Mon, Wed, Fri</td><td>16:00–17:00</td><td>Aibar S.</td></tr>
+      <tr><td>Ages 11–14</td><td>Tue, Thu, Sat</td><td>17:00–18:30</td><td>Ernur E.</td></tr>
+      <tr><td>Adults 18–40</td><td>Mon, Wed, Fri</td><td>19:30–21:00</td><td>Alif I.</td></tr>
+    </table></div>
+  </section>
+  <section class="alt" id="coaches">
+    <h2>Coaches</h2>
+    <div class="grid">
+      <div><img src="coach-a.webp" width="400" height="400" loading="lazy" alt="Aibar in a white judo uniform"><h3>Aibar S.</h3><p>Children group.</p></div>
+      <div><img src="coach-b.webp" width="400" height="400" loading="lazy" alt="Alif demonstrating a takedown"><h3>Ernur E.</h3><p>Teenage group.</p></div>
+      <div><img src="coach-c.webp" width="400" height="400" loading="lazy" alt="Ernur demonstrating a grip"><h3>Alif I.</h3><p>Adult group.</p></div>
+    </div>
+    </div>
+  </section>
+  <section id="trial">
+    <h2>Book a free trial class</h2>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="d56bd34f-e181-4e1d-bf35-e87ba457a014">
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off">
+      <label>Your name <input name="name" required></label>
+      <label>Phone or email <input name="contact" required></label>
+      <label>Group <select name="group"><option>Ages 7–10</option><option>Ages 11–14</option><option>Adults</option></select></label>
+      <p>We collect your name, contact and group only to arrange your trial class. The form is processed by Web3Forms. <a href="#privacy">Privacy notice</a></p>
+      <div class="h-captcha" data-captcha="true"></div>
+      <button type="submit">Book a free trial class</button>
+    </form>
+  </section>
+</main>
+<footer class="alt">
+  <h2 id="privacy">Privacy notice</h2>
+  <p>Your data is used only to contact you about the trial class. It is sent over HTTPS to Web3Forms and to the site owner’s email, and is not sold. To have it deleted, write to 5037at@gmail.com.</p>
+  <p>Student demonstration site, not a real club.</p>
+</footer>
+<script src="https://web3forms.com/client/script.js" async defer></script>
+</body>
+</html>
